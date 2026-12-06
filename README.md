@@ -11,10 +11,9 @@
 
 ## DEOBF?
 
-| | |
-| :---: | :---: |
-| <img src="assets/deobf-1.png" width="280" alt="DEOBF? 1"> | <img src="assets/deobf-2.jpg" width="280" alt="DEOBF? 2"> |
-| <img src="assets/deobf-3.jpg" width="280" alt="DEOBF? 3"> | <img src="assets/deobf-4.jpg" width="280" alt="DEOBF? 4"> |
+| | | | |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/deobf-1.png" width="200" alt="DEOBF? 1"> | <img src="assets/deobf-2.jpg" width="200" alt="DEOBF? 2"> | <img src="assets/deobf-3.jpg" width="200" alt="DEOBF? 3"> | <img src="assets/deobf-4.jpg" width="200" alt="DEOBF? 4"> |
 
 ---
 
